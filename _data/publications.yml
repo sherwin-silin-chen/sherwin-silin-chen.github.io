@@ -1,5 +1,14 @@
 [
   {
+    "venue": "AAAI",
+    "year": 2027,
+    "title": "Flowmer: Flow Guidance for Unified Anomaly Detection",
+    "url": null,
+    "authors": "Tianrui Zhang; Andy Liu; Haowen Lan; **Silin Chen**; Ningmu Zou.",
+    "resources": [],
+    "group": "other"
+  },
+  {
     "venue": "IJCV",
     "year": 2026,
     "title": "FedDyMem: Efficient Federated Learning with Dynamic Memory and Memory-Reduce for Unsupervised Image Anomaly Detection",
